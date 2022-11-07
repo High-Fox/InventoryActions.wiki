@@ -1,4 +1,4 @@
-A group of conditions that must all pass.
+A group of conditions that must **all pass**.
 
 ```jsonc
 {
