@@ -4,7 +4,7 @@ Checks if an item is included in a given list or that it's name matches a given 
 {
     "type": "inventoryactions:item",
     "source": ...
-    "items": [...],
+    "items": [ ... ],
     "name": ...
 }
 ```
