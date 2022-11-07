@@ -1,4 +1,4 @@
-Inverts a condition, requiring that it DOESN'T pass.
+Inverts a condition, requiring that it **doesn't pass**.
 
 ```jsonc
 {
