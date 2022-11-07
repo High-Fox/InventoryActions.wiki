@@ -17,7 +17,7 @@ Conditions and functions always require a `type` key, which contains the name of
 ```
 {
     "type": "name",
-    "foo": "bar"
+    "argument": "value"
     ...
 }
 ```
