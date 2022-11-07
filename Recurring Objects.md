@@ -36,5 +36,7 @@ An item map is simply a list of key-value pairs of item names. These are useful 
 For conveniancy, there are a few useful **dynamic item maps**. These are registered in-code, and therefore automatically update their contents depending on what mods you have loaded. To use them, just insert their name in place of an item map object.
 
 * `inventoryactions:strippables`: Mapping of log blocks to their stripped counterparts
+* `inventoryactions:oxidization_add`: Mapping of oxidizable blocks to their next oxidization states
+* `inventoryactions:oxidization_remove`: Mapping of oxidizable blocks to their previous oxidization states
+* `inventoryactions:wax_off`: Mapping of waxable, unwaxed blocks to their waxed counterparts
 * `inventoryactions:wax_off`: Mapping of waxed blocks to their unwaxed counterparts
-* `inventoryactions:oxidization_off`: Mapping of oxidizable blocks to their previous oxidization states
