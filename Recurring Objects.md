@@ -4,7 +4,7 @@ Resource locations are unique identitifiers that reference various things within
 * `minecraft:stone`
 * `othermod:custom_block`
 
-If a namespace is not provided, it will instead become `minecraft`, so **make sure that you include it when referencing modded objects!**
+**Note:** If a namespace is not provided, it will instead become `minecraft`, so make sure that you include it when referencing modded objects!
 
 More info [here.](https://minecraft.fandom.com/wiki/Resource_location)
 
@@ -23,3 +23,18 @@ Inventory actions provide certain [loot context parameters](https://minecraft.fa
 | ------------ | --------------- |
 | `origin`: the players block position | `tool`: can be specified in certain conditions/functions |
 | `this`: the player |
+
+# Item Map
+An item map is simply a list of key-value pairs of item names. These are useful when making an inventory action that needs to change depending on the input as it prevents the need to create many slightly different action files.
+```jsonc
+{
+    "minecraft:stone": "minecraft:cobblestone",
+    "minecraft:deepslate": "minecraft:cobbled_deepslate",
+    ...
+}
+```
+For conveniancy, there are a few useful **dynamic item maps**. These are registered in-code, and therefore automatically update their contents depending on what mods you have loaded. To use them, just insert their name in place of an item map object.
+
+* `inventoryactions:strippables`: Mapping of log blocks to their stripped counterparts
+* `inventoryactions:wax_off`: Mapping of waxed blocks to their unwaxed counterparts
+* `inventoryactions:oxidization_off`: Mapping of oxidizable blocks to their previous oxidization states
