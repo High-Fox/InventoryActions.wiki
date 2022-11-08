@@ -14,7 +14,7 @@ Inventory action files define an **array of condition objects**, as well as an *
 
 Conditions and functions always require a `type` key, which contains the name of the condition/function you want to add. Any arguments required can then also be added as key-value pairs.
 
-```
+```jsonc
 {
     "type": "name",
     "argument": "value",
