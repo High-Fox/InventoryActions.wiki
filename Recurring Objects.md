@@ -45,7 +45,7 @@ Inventory actions provide certain [loot context parameters](https://minecraft.fa
 | `origin`: the players block position | `tool`: can be specified in certain conditions/functions |
 | `this`: the player |
 
-# Item Map
+# Item Maps
 An item map is simply a list of key-value pairs of item names. These are useful when making an inventory action that needs to change depending on the input as it prevents the need to create many slightly different action files.
 
 ```jsonc
