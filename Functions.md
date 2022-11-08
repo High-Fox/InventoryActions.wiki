@@ -23,9 +23,9 @@ Applies [item functions](https://minecraft.fandom.com/wiki/Item_modifier#Item_fu
 }
 ```
 
-* **`source`**: An [[item source|Recurring Objects.md#item-source]] to apply the functions to
+* **`source`**: An [[item source|Recurring Objects#item-source]] to apply the functions to
 * **`functions`**: An array of item functions
-* **`tool`**: **(Optional)**: Either an [[item source|Recurring Objects.md#item-source]] or item provider (ITEM PROVIDERS LINK) to be used as the `tool` loot context parameter  
+* **`tool`**: **(Optional)**: Either an [[item source|Recurring Objects#item-source]] or item provider (ITEM PROVIDERS LINK) to be used as the `tool` loot context parameter  
 
 **Note:** Make sure you don't use item functions that reference paramaters not given. More info [[here|Recurring Objects#loot-context]]
 
@@ -40,7 +40,7 @@ Damages (and potentially breaks) an item.
 }
 ```
 
-* **`source`**: An [[item source|Recurring Objects.md#item-source]] to damage
+* **`source`**: An [[item source|Recurring Objects#item-source]] to damage
 * **`amount`**: A [[number provider|Recurring Objects#number-providers]]
 
 # Shrink Item
@@ -54,7 +54,7 @@ Decrements an item's count. (Can also be used to increase an item's count)
 }
 ```
 
-* **`source`**: An [[item source|Recurring Objects.md#item-source]] to shrink
+* **`source`**: An [[item source|Recurring Objects#item-source]] to shrink
 * **`amount`**: A [[number provider|Recurring Objects#number-providers]]. A negative number will increase the count
 
 # Give Items
