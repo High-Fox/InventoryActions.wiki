@@ -7,7 +7,7 @@ Conditions are defined inside an array within an inventory action file. They all
     }
 ]
 ```
-**Note:** Every inventory action must have at least 1 condition, or else it will not be loaded.
+**Note:** Inventory actions must have at least 1 condition, or else it will not be loaded.
 
 ***
 
