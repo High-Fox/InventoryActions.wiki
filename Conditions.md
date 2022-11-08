@@ -23,7 +23,7 @@ Checks if an item is included in a given list or that it's name matches a given 
 }
 ```
 
-* **`source`**: An [[item source|Recurring Objects.md#item-source]] to test against
+* **`source`**: An [[item source|Recurring Objects#item-source]] to test against
 * **`items`**: Array of valid item names
 * **`name`**: A [regular expression](https://dl.icewarp.com/online_help/203030104.htm) tested against the item's name
 
@@ -36,7 +36,7 @@ Checks if an item is contained in a tag.
     "tags": [ ... ]
 }
 ```
-* **`source`**: An [[item source|Recurring Objects.md#item-source]] to test against
+* **`source`**: An [[item source|Recurring Objects#item-source]] to test against
 * **`tags`**: Array of valid item or block tags  
 
 **Note:** Block tags will only work if the item is a block item.
@@ -58,7 +58,7 @@ Checks an item's [tool tier](https://minecraft.fandom.com/wiki/Tiers#Tiers)
 }
 ```
 
-* **`source`**: An [[item source|Recurring Objects.md#item-source]] to test against
+* **`source`**: An [[item source|Recurring Objects#item-source]] to test against
 * **`tier`**: Either the name of a tier that must match exactly, or an object with names of a minimum and maximum tier
 
 # NBT Condition
@@ -74,11 +74,11 @@ Compares an item's [NBT tag](https://minecraft.fandom.com/wiki/NBT_format) to th
 }
 ```
 
-* **`source`**: An [[item source|Recurring Objects.md#item-source]] to test against
+* **`source`**: An [[item source|Recurring Objects#item-source]] to test against
 * **`nbt`**: An object containing the nbt data the item must contain
 
 # Item Map Condition
-Checks whether an item is contained within an [[item map|Recurring Objects.md#item-maps]].
+Checks whether an item is contained within an [[item map|Recurring Objects#item-maps]].
 
 ```jsonc
 {
@@ -91,7 +91,7 @@ Checks whether an item is contained within an [[item map|Recurring Objects.md#it
 }
 ```
 
-* **`source`**: An [[item source|Recurring Objects.md#item-source]] to test against
+* **`source`**: An [[item source|Recurring Objects#item-source]] to test against
 * **`item_map`**: An item map object or reference
 * **`check_values`**: **(Optional)** Whether or not to check the item map's values instead of it's keys. Defaults to false
 
