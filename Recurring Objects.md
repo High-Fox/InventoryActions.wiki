@@ -12,8 +12,29 @@ More info [here.](https://minecraft.fandom.com/wiki/Resource_location)
 **`action_target`**: The slotted item the player has right clicked  
 **`action_using`**: The carried item the player has right clicked with
 
-# Number Provider
-Same as [the ones used in vanilla.](https://minecraft.fandom.com/wiki/Loot_table#Number_Providers) Can be an integer or an object with a `type` key.
+# Number Providers
+Same as [the ones used in vanilla](https://minecraft.fandom.com/wiki/Loot_table#Number_Providers), can be a constant value or an object with a `type` key. Floating point numbers are supported, but may be rounded to a whole number depending on the situation. For example:
+
+* A constant value of 2
+
+```jsonc
+"amount": 2
+// Evaluates to
+"amount": {
+    "type": "minecraft:constant",
+    "value": 2
+}
+```
+
+* A random number between 2 and 4.5 (inclusive)
+
+```jsonc
+{
+    "type": "minecraft:uniform",
+    "min": 2,
+    "max": 4.5
+}
+```
 
 # Loot Context
 Inventory actions provide certain [loot context parameters](https://minecraft.fandom.com/wiki/Loot_table#Loot_context_types) that can be referenced by loot tables, number providers and loot item functions.  
@@ -26,6 +47,7 @@ Inventory actions provide certain [loot context parameters](https://minecraft.fa
 
 # Item Map
 An item map is simply a list of key-value pairs of item names. These are useful when making an inventory action that needs to change depending on the input as it prevents the need to create many slightly different action files.
+
 ```jsonc
 {
     "minecraft:stone": "minecraft:cobblestone",
@@ -33,6 +55,7 @@ An item map is simply a list of key-value pairs of item names. These are useful 
     ...
 }
 ```
+
 For conveniancy, there are a few useful **dynamic item maps**. These are registered in-code, and therefore automatically update their contents depending on what mods you have loaded. To use them, just insert their name in place of an item map object.
 
 * `inventoryactions:strippables`: Mapping of log blocks to their stripped counterparts
