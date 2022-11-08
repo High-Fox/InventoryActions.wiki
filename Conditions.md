@@ -1,0 +1,134 @@
+Conditions are defined inside an array within an inventory action file. They all require a `type` key which contains the name of the condition. As of now, all conditions are registered within the `inventoryactions` namespace, so make sure to include it in the name.
+```jsonc
+"conditions": [
+    {
+        "type": "inventoryactions:...",
+        ...
+    }
+]
+```
+**Note:** Every inventory action must have at least 1 condition, or else it will not be loaded.
+
+***
+
+# Item Condition
+Checks if an item is included in a given list or that it's name matches a given pattern.
+
+```jsonc
+{
+    "type": "inventoryactions:item",
+    "source": ...
+    "items": [ ... ],
+    "name": ...
+}
+```
+
+* **`source`**: An [[item source|Recurring Objects.md#item-source]] to test against
+* **`items`**: Array of valid item names
+* **`name`**: A [regular expression](https://dl.icewarp.com/online_help/203030104.htm) tested against the item's name
+
+# Tag Condition
+Checks if an item is contained in a tag.
+```jsonc
+{
+    "type": "inventoryactions:tag",
+    "source": ...,
+    "tags": [ ... ]
+}
+```
+* **`source`**: An [[item source|Recurring Objects.md#item-source]] to test against
+* **`tags`**: Array of valid item or block tags  
+
+**Note:** Block tags will only work if the item is a block item.
+
+# Item Tier Condition
+Checks an item's [tool tier](https://minecraft.fandom.com/wiki/Tiers#Tiers)
+
+```jsonc
+{
+    "type": "inventoryactions:item_tier",
+    "source": ...,
+    
+    "tier": ...,
+    // OR
+    "tier": {
+        "minimum": ...,
+        "maximum": ...
+    }
+}
+```
+
+* **`source`**: An [[item source|Recurring Objects.md#item-source]] to test against
+* **`tier`**: Either the name of a tier that must match exactly, or an object with names of a minimum and maximum tier
+
+# NBT Condition
+Compares an item's [NBT tag](https://minecraft.fandom.com/wiki/NBT_format) to the specified object
+
+```jsonc
+{
+    "type": "inventoryactions:nbt",
+    "source": ...,
+    "nbt": {
+        ...
+    }
+}
+```
+
+* **`source`**: An [[item source|Recurring Objects.md#item-source]] to test against
+* **`nbt`**: An object containing the nbt data the item must contain
+
+# Item Map Condition
+Checks whether an item is contained within an [[item map|Recurring Objects.md#item-maps]].
+
+```jsonc
+{
+    "type": "inventoryactions:item_map",
+    "source": ...,
+    "item_map": {
+        ...
+    },
+    "check_values": false
+}
+```
+
+* **`source`**: An [[item source|Recurring Objects.md#item-source]] to test against
+* **`item_map`**: An item map object or reference
+* **`check_values`**: **(Optional)** Whether or not to check the item map's values instead of it's keys. Defaults to false
+
+# Invert Condition
+Inverts a condition, requiring that it **doesn't pass**.
+
+```jsonc
+{
+    "type": "inventoryactions:invert",
+    "condition": {
+        ...
+    }
+}
+```
+
+* **`condition`**: Condition to invert
+
+# And Condition
+Groups multiple conditions and checks that **all of them** pass (this is the behaviour of the root conditions array).
+
+```jsonc
+{
+    "type": "inventoryactions:and",
+    "children": [ ... ]
+}
+```
+
+* **`children`**: Array of conditions
+
+# Or Condition
+Groups multiple conditions, of which **only one needs to pass**.
+
+```jsonc
+{
+    "type": "inventoryactions:or",
+    "children": [ ... ]
+}
+```
+
+* **`children`**: Array of conditions
