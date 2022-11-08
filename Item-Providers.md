@@ -1,4 +1,4 @@
-Item providers are used to construct items that can be passed into functions. Like always, a `type` key is needed to define the type of provider. If a type key isn't given, it will default to `inventoryactions:simple` and therefore attempt to create a single item provider.  
+Item providers are used to construct items that can be passed into functions. Like always, a `type` key is needed to define the type of provider. If a type key isn't given, it will default to `inventoryactions:simple` and therefore attempt to create a simple item provider (If that fails the action will not load).  
 
 **Note:** For providers which use item modifiers, make sure you don't use item functions that reference paramaters not given. More info [[here|Recurring Objects#loot-context]]
 
