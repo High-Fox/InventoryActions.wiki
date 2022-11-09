@@ -17,7 +17,7 @@ Executes a function only if certain conditions are met
 ```jsonc
 {
     "type": "inventoryactions:conditional",
-    "function" {
+    "function": {
         ...
     },
     "conditions": [ ... ]
