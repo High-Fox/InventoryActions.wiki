@@ -11,6 +11,22 @@ Functions are also defined inside an array within an inventory action file. They
 
 ***
 
+# Conditional
+Executes a function only if certain conditions are met
+
+```jsonc
+{
+    "type": "inventoryactions:conditional",
+    "function" {
+        ...
+    },
+    "conditions": [ ... ]
+}
+```
+
+* **`function`**: The function to run
+* **`conditions`**: An array of conditions that must pass
+
 # Apply Modifiers
 Applies [item functions](https://minecraft.fandom.com/wiki/Item_modifier#Item_function_JSON_format) to an item.
 
