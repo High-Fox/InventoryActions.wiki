@@ -115,11 +115,11 @@ Groups multiple conditions and checks that **all of them** pass (this is the beh
 ```jsonc
 {
     "type": "inventoryactions:and",
-    "children": [ ... ]
+    "conditions": [ ... ]
 }
 ```
 
-* **`children`**: Array of conditions
+* **`conditions`**: Array of conditions
 
 # Or Condition
 Groups multiple conditions, of which **only one needs to pass**.
@@ -127,8 +127,8 @@ Groups multiple conditions, of which **only one needs to pass**.
 ```jsonc
 {
     "type": "inventoryactions:or",
-    "children": [ ... ]
+    "conditions": [ ... ]
 }
 ```
 
-* **`children`**: Array of conditions
+* **`conditions`**: Array of conditions
