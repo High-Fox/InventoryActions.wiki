@@ -24,8 +24,8 @@ Executes a function only if certain conditions are met
 }
 ```
 
-* **`function`**: The function to run
-* **`conditions`**: An array of conditions that must pass
+* **`function`**: The function to run if all conditions pass
+* **`conditions`**: An array of conditions
 
 # Apply Modifiers
 Applies [item functions](https://minecraft.fandom.com/wiki/Item_modifier#Item_function_JSON_format) to an item.
@@ -35,13 +35,18 @@ Applies [item functions](https://minecraft.fandom.com/wiki/Item_modifier#Item_fu
     "type": "inventoryactions:apply_modifiers",
     "source": ...,
     "functions": [ ... ],
-    "tool": ...
+    
+    "tool": ...,
+    "block_state": {
+        ...
+    }
 }
 ```
 
 * **`source`**: An [[item source|Recurring Objects#item-source]] to apply the functions to
 * **`functions`**: An array of item functions
-* **`tool`**: **(Optional)**: Either an [[item source|Recurring Objects#item-source]] or [[item provider|Item Providers]] to be used as the `tool` loot context parameter  
+* **`tool`**: **(Optional)**: Either an [[item source|Recurring Objects#item-source]] or [[item provider|Item Providers]] to be used as the `tool` loot context parameter
+* **`block_state`**: **(Optional)**: A [[block state|Recurring Objects#block-states]] to be used as the `block_state` loot context parameter
 
 **Note:** Make sure you don't use item functions that reference paramaters not given. More info [[here|Recurring Objects#loot-context]]
 
