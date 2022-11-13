@@ -11,11 +11,11 @@ More info [here.](https://minecraft.fandom.com/wiki/Resource_location)
 # Item Source
 * **`action_target`**: The slotted item the player has right clicked
 * **`action_using`**: The carried item the player has right clicked with
-* **`player`**: A reference to a slot
-  * **`player.inventory.x`**: Player's inventory (0-35)
-  * **`player.hotbar.x`**: Hotbar slot (0-8)
-  * **`player.armor.x`**: Armor slot (head, chest, legs, or feet)
-  * **`player.weapon.x`**: Offhand or mainhand
+* **`player`**: A reference to a slot in the following locations:
+  * **`player.inventory.X`**: Player inventory slot number (0-35)
+  * **`player.hotbar.X`**: Hotbar slot number (0-8)
+  * **`player.armor.X`**: Armor slot (head, chest, legs, or feet)
+  * **`player.weapon.X`**: Offhand or mainhand
 
 # Number Providers
 Same as [the ones used in vanilla](https://minecraft.fandom.com/wiki/Loot_table#Number_Providers), can be a constant value or an object with a `type` key. Floating point numbers are supported, but may be rounded to a whole number depending on the situation. For example:
@@ -48,7 +48,22 @@ Inventory actions provide certain [loot context parameters](https://minecraft.fa
 | Always given | Sometimes given |
 | ------------ | --------------- |
 | `origin`: the players block position | `tool`: an item |
-| `this`: the player | `block_state`: a blockstate
+| `this`: the player | `block_state`: a blockstate |
+
+# Block States
+Block states define a block in a specific state. They consist of the name of the block and, optionally, an object that maps property names to their values. For example:
+```jsonc
+{
+    "Name": "minecraft:spruce_trapdoor",
+    "Properties": {
+        "facing": "east",
+        "half": "bottom",
+        "open": true
+    }
+}
+```
+
+A list of blocks and their associated properties can be found [here.](https://minecraft.fandom.com/wiki/Block_states)
 
 # Item Maps
 An item map is a list of key-value pairs of item names. These are useful when making an inventory action that needs to change depending on the input as it prevents the need to create many slightly different action files.
