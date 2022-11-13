@@ -46,6 +46,7 @@ Returns items from an [item tag](https://minecraft.fandom.com/wiki/Tag#Items), o
 * **`amount`**: **(Optional)**: The amount of items to return from the tag, or all of them if not given. **Items are retrieved randomly**
 * **`functions`**: **(Optional)**: An array of [item functions](https://minecraft.fandom.com/wiki/Item_modifier#Item_function_JSON_format) to apply to the items
 * **`tool`**: **(Optional)**: Either an [[item source|Recurring Objects#item-source]] or item provider to be used as the `tool` loot context parameter (If the provider produces multiple items, only the first will be used)
+* **`block_state`**: **(Optional)**: A [[block state|Recurring Objects#block-states]] to be used as the `block_state` loot context parameter
 
 # Loot Table Provider
 Gets the items returned by a [loot table](https://minecraft.fandom.com/wiki/Loot_table)
