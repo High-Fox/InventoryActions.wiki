@@ -12,13 +12,18 @@ A simple provider which produces 1 item, optionally with modifiers applied to it
     "type": "inventoryactions:simple",
     "item": ...,
     "functions": [ ... ],
-    "tool": ...
+    
+    "tool": ...,
+    "block_state": {
+        ...
+    }
 }
 ```
 
 * **`item`**: Name of the item to give
 * **`functions`**: **(Optional)**: An array of [item functions](https://minecraft.fandom.com/wiki/Item_modifier#Item_function_JSON_format) to apply to the item
 * **`tool`**: **(Optional)**: Either an [[item source|Recurring Objects#item-source]] or item provider to be used as the `tool` loot context parameter (If the provider produces multiple items, only the first will be used)
+* **`block_state`**: **(Optional)**: A [[block state|Recurring Objects#block-states]] to be used as the `block_state` loot context parameter
 
 # Tag Item Provider
 Returns items from an [item tag](https://minecraft.fandom.com/wiki/Tag#Items), optionally applying modifiers to them
@@ -29,7 +34,11 @@ Returns items from an [item tag](https://minecraft.fandom.com/wiki/Tag#Items), o
     "tag": ...,
     "amount": ...,
     "functions": [ ... ],
-    "tool": ...
+    
+    "tool": ...,
+    "block_state": {
+        ...
+    }
 }
 ```
 
@@ -45,12 +54,17 @@ Gets the items returned by a [loot table](https://minecraft.fandom.com/wiki/Loot
 {
     "type": "inventoryactions:loot_table",
     "loot_table": ...,
-    "tool": ...
+    
+    "tool": ...,
+    "block_state": {
+        ...
+    }
 }
 ```
 
 * **`loot_table`**: A [[resource location|Recurring Objects#resource-location]] that points to the loot table
 * **`tool`**: **(Optional)**: Either an [[item source|Recurring Objects#item-source]] or item provider to be used as the `tool` loot context parameter (If the provider produces multiple items, only the first will be used)
+* **`block_state`**: **(Optional)**: A [[block state|Recurring Objects#block-states]] to be used as the `block_state` loot context parameter
 
 # Mapped Item Provider
 Returns different items depending on an input item, optionally applying modifiers to it
@@ -61,7 +75,11 @@ Returns different items depending on an input item, optionally applying modifier
     "source": ...,
     "item_map": ...,
     "functions": [ ... ],
-    "tool": ...
+    
+    "tool": ...,
+    "block_state": {
+        ...
+    }
 }
 ```
 
@@ -69,6 +87,7 @@ Returns different items depending on an input item, optionally applying modifier
 * **`item_map`**: An [[item map|Recurring Objects#item-maps]] to get the corresponding item from
 * **`functions`**: **(Optional)**: An array of [item functions](https://minecraft.fandom.com/wiki/Item_modifier#Item_function_JSON_format) to apply to the items
 * **`tool`**: **(Optional)**: Either an [[item source|Recurring Objects#item-source]] or item provider to be used as the `tool` loot context parameter (If the provider produces multiple items, only the first will be used)
+* **`block_state`**: **(Optional)**: A [[block state|Recurring Objects#block-states]] to be used as the `block_state` loot context parameter
 
 # Group Provider
 For conveniance, groups multiple item providers together and applies modifiers to all of their results  
@@ -79,10 +98,15 @@ For conveniance, groups multiple item providers together and applies modifiers t
     "type": "inventoryactions:group",
     "children": [ ... ],
     "functions": [ ... ],
-    "tool": ...
+    
+    "tool": ...,
+    "block_state": {
+        ...
+    }
 }
 ```
 
 * **`children`**: An array of item providers
 * **`functions`**: **(Optional)**: An array of [item functions](https://minecraft.fandom.com/wiki/Item_modifier#Item_function_JSON_format) to apply to the item providers. If a sub-provider has its own item functions, those are applied first
 * **`tool`**: **(Optional)**: Either an [[item source|Recurring Objects#item-source]] or item provider to be used as the `tool` loot context parameter (If the provider produces multiple items, only the first will be used)
+* **`block_state`**: **(Optional)**: A [[block state|Recurring Objects#block-states]] to be used as the `block_state` loot context parameter
