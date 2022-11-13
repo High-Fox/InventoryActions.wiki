@@ -7,7 +7,7 @@ Conditions are defined inside an array within an inventory action file. They all
     }
 ]
 ```
-**Note:** Inventory actions must have at least 1 condition, and will not run with an empty target or carried item.
+**Note:** Inventory actions must have at least 1 condition.
 
 ***
 
@@ -37,9 +37,7 @@ Checks if an item is contained in a tag.
 }
 ```
 * **`source`**: An [[item source|Recurring Objects#item-source]] to test against
-* **`tags`**: Array of valid item or block tags  
-
-**Note:** Block tags will only work if the item is a block item.
+* **`tags`**: Array of item tag names
 
 # Item Tier Condition
 Checks an item's [tool tier](https://minecraft.fandom.com/wiki/Tiers#Tiers)
@@ -60,6 +58,20 @@ Checks an item's [tool tier](https://minecraft.fandom.com/wiki/Tiers#Tiers)
 
 * **`source`**: An [[item source|Recurring Objects#item-source]] to test against
 * **`tier`**: Either the name of a tier that must match exactly, or an object with names of a minimum and maximum tier
+
+# Player Condition
+Check certain information about the player
+
+```jsonc
+{
+    "type": "inventoryactions:player",
+    "dimension": ...,
+    "gamemode": ...
+}
+```
+
+* **`dimension`**: The name of a dimension the player must be in
+* **`gamemode`**: The gamemode the player must be in (survival, adventure, creative, or spectator)
 
 # NBT Condition
 Compares an item's [NBT tag](https://minecraft.fandom.com/wiki/NBT_format) to the specified object
