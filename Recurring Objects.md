@@ -9,8 +9,13 @@ Resource locations are unique identitifiers that reference various things within
 More info [here.](https://minecraft.fandom.com/wiki/Resource_location)
 
 # Item Source
-**`action_target`**: The slotted item the player has right clicked  
-**`action_using`**: The carried item the player has right clicked with
+* **`action_target`**: The slotted item the player has right clicked
+* **`action_using`**: The carried item the player has right clicked with
+* **`player`**: A reference to a slot
+  * **`player.inventory.x`**: Player's inventory (0-35)
+  * **`player.hotbar.x`**: Hotbar slot (0-8)
+  * **`player.armor.x`**: Armor slot (head, chest, legs, or feet)
+  * **`player.weapon.x`**: Offhand or mainhand
 
 # Number Providers
 Same as [the ones used in vanilla](https://minecraft.fandom.com/wiki/Loot_table#Number_Providers), can be a constant value or an object with a `type` key. Floating point numbers are supported, but may be rounded to a whole number depending on the situation. For example:
@@ -42,11 +47,11 @@ Inventory actions provide certain [loot context parameters](https://minecraft.fa
 
 | Always given | Sometimes given |
 | ------------ | --------------- |
-| `origin`: the players block position | `tool`: can be specified in certain conditions/functions |
-| `this`: the player |
+| `origin`: the players block position | `tool`: an item |
+| `this`: the player | `block_state`: a blockstate
 
 # Item Maps
-An item map is simply a list of key-value pairs of item names. These are useful when making an inventory action that needs to change depending on the input as it prevents the need to create many slightly different action files.
+An item map is a list of key-value pairs of item names. These are useful when making an inventory action that needs to change depending on the input as it prevents the need to create many slightly different action files.
 
 ```jsonc
 {
@@ -61,5 +66,5 @@ For conveniancy, there are a few useful **dynamic item maps**. These are registe
 * `inventoryactions:strippables`: Mapping of log blocks to their stripped counterparts
 * `inventoryactions:oxidization_add`: Mapping of oxidizable blocks to their next oxidization states
 * `inventoryactions:oxidization_remove`: Mapping of oxidizable blocks to their previous oxidization states
-* `inventoryactions:wax_off`: Mapping of waxable, unwaxed blocks to their waxed counterparts
+* `inventoryactions:wax_on`: Mapping of waxable, unwaxed blocks to their waxed counterparts
 * `inventoryactions:wax_off`: Mapping of waxed blocks to their unwaxed counterparts
