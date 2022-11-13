@@ -3,11 +3,11 @@ Inventory action files define an **array of condition objects**, as well as an *
 ```jsonc
 {
     "conditions": [
-    
+        ...
     ],
             
     "functions": [
-    
+        ...
     ]
 }
 ```
