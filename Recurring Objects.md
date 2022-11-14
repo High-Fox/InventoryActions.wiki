@@ -34,7 +34,7 @@ Same as [the ones used in vanilla](https://minecraft.fandom.com/wiki/Loot_table#
 * A random number between 2 and 4.5 (inclusive)
 
 ```jsonc
-{
+"amount": {
     "type": "minecraft:uniform",
     "min": 2,
     "max": 4.5
@@ -76,7 +76,7 @@ An item map is a list of key-value pairs of item names. These are useful when ma
 }
 ```
 
-For conveniancy, there are a few useful **dynamic item maps**. These are registered in-code, and therefore automatically update their contents depending on what mods you have loaded. To use them, just insert their name in place of an item map object.
+For conveniance, there are a few useful **dynamic item maps**. These are registered in-code, and therefore automatically update their contents depending on what mods you have loaded. To use them, just insert their name in place of an item map object.
 
 * `inventoryactions:strippables`: Mapping of log blocks to their stripped counterparts
 * `inventoryactions:oxidization_add`: Mapping of oxidizable blocks to their next oxidization states
