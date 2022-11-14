@@ -25,7 +25,7 @@ Checks if an item is included in a given list or that it's name matches a given 
 
 * **`source`**: An [[item source|Recurring Objects#item-source]] to test against
 * **`items`**: **(Optional)**: Array of valid item names
-* **`name`**: **(Optional)**: A [regular expression](https://dl.icewarp.com/online_help/203030104.htm) tested against the item's name
+* **`name`**: **(Optional)**: A [regular expression](https://en.wikipedia.org/wiki/Regular_expression) tested against the item's name
 
 # Tag Condition
 Checks if an item is contained in a tag.
@@ -74,7 +74,7 @@ Check certain information about the player
 * **`gamemode`**: **(Optional)**: The gamemode the player must be in (survival, adventure, creative, or spectator)
 
 # NBT Condition
-Compares an item's [NBT tag](https://minecraft.fandom.com/wiki/NBT_format) to the specified object
+Checks an item's [NBT tag](https://minecraft.fandom.com/wiki/NBT_format)
 
 ```jsonc
 {
