@@ -14,8 +14,8 @@ More info [here.](https://minecraft.fandom.com/wiki/Resource_location)
 * **`player`**: A reference to a slot in the following locations:
   * **`player.inventory.X`**: Player inventory slot number (0-35)
   * **`player.hotbar.X`**: Hotbar slot number (0-8)
-  * **`player.armor.X`**: Armor slot (head, chest, legs, or feet)
-  * **`player.weapon.X`**: Offhand or mainhand
+  * **`player.armor.X`**: Armor slot name (head, chest, legs, or feet)
+  * **`player.weapon.X`**: Either offhand or mainhand
 
 # Number Providers
 Same as [the ones used in vanilla](https://minecraft.fandom.com/wiki/Loot_table#Number_Providers), can be a constant value or an object with a `type` key. Floating point numbers are supported, but may be rounded to a whole number depending on the situation. For example:
@@ -45,7 +45,7 @@ Same as [the ones used in vanilla](https://minecraft.fandom.com/wiki/Loot_table#
 Inventory actions provide certain [loot context parameters](https://minecraft.fandom.com/wiki/Loot_table#Loot_context_types) that can be referenced by loot tables, number providers and loot item functions.  
 **Make sure your inventory actions don't reference context parameters that aren't supplied, or else they will produce errors!**
 
-| Always given | Sometimes given |
+| Always given | May be given |
 | ------------ | --------------- |
 | `origin`: the players block position | `tool`: an item |
 | `this`: the player | `block_state`: a blockstate |
