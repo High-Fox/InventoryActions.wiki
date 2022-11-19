@@ -1,7 +1,3 @@
----
-title: "Getting Started"
----
-
 ## Installing the Mod
 The install process is the same as any other mod, just place it inside the mods folder and you're good to go!  
 
