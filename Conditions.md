@@ -19,19 +19,21 @@ Checks if an item is included in a given list or that it's name matches a given 
     "type": "inventoryactions:item",
     "source": ...
     "items": [ ... ],
-    "name": ...
+    "namespace": ...,
+    "path": ...
 }
 ```
 
 * **`source`**: An [[item source|Recurring Objects#item-source]] to test against
 * **`items`**: **(Optional)**: Array of valid item names
-* **`name`**: **(Optional)**: A [regular expression](https://en.wikipedia.org/wiki/Regular_expression) tested against the item's name
+* **`namespace`**: **(Optional)**: A [regular expression](https://en.wikipedia.org/wiki/Regular_expression) tested against the **namespace** of the item's resource location
+* **`path`**: **(Optional)**: A [regular expression](https://en.wikipedia.org/wiki/Regular_expression) tested against the **path** of the item's resource location
 
 # Tag Condition
 Checks if an item is contained in a tag.
 ```jsonc
 {
-    "type": "inventoryactions:tag",
+    "type": "inventoryactions:item_tag",
     "source": ...,
     "tags": [ ... ]
 }
@@ -66,12 +68,20 @@ Check certain information about the player
 {
     "type": "inventoryactions:player",
     "dimension": ...,
-    "gamemode": ...
+    "gamemode": ...,
+    
+    "experience": ...,
+    // OR
+    "experience": {
+        "minimum": ...,
+        "maximum": ...
+    }
 }
 ```
 
 * **`dimension`**: **(Optional)**: The name of a dimension the player must be in
 * **`gamemode`**: **(Optional)**: The gamemode the player must be in (survival, adventure, creative, or spectator)
+* **`experience`**: **(Optional)**: How many experience levels the player must have. Either a constant value or an object with the minimum and maximum values
 
 # NBT Condition
 Checks an item's [NBT tag](https://minecraft.fandom.com/wiki/NBT_format)
