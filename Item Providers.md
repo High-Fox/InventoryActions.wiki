@@ -91,7 +91,7 @@ Returns different items depending on an input item, optionally applying modifier
 * **`block_state`**: **(Optional)**: A [[block state|Recurring Objects#block-states]] to be used as the `block_state` loot context parameter
 
 # Group Provider
-For conveniance, groups multiple item providers together and applies modifiers to all of their results  
+For convenience, groups multiple item providers together and applies modifiers to all of their results  
 **Note:** This will only affect item providers which normally accept an array of item modifiers
 
 ```jsonc
