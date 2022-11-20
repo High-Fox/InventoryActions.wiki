@@ -4,7 +4,7 @@ The install process is the same as any other mod, just place it inside the mods 
 **Note:** If you are installing on a server keep in mind that **players must also have the mod** in order to connect.
 
 ## Default Inventory Actions
-There are several actions included in the mod, which are found [here](https://github.com/High-Fox/InventoryActions/tree/1.19.2/src/main/resources/data/inventoryactions/inventory_actions) and can be used as examples.
+There are several actions included in the mod, which are found [here.](https://github.com/High-Fox/InventoryActions/tree/1.19.2/src/main/resources/data/inventoryactions/inventory_actions)
 
 If you wish to modify one of the default inventory actions, you must override it with a datapack. To override an inventory action, create a JSON file with the same name within `data/inventoryactions/inventory_actions/` inside a datapack. You can then change the contents to whatever you want, or disable it by setting the contents as:
 ```jsonc
@@ -12,6 +12,8 @@ If you wish to modify one of the default inventory actions, you must override it
     "empty": true
 }
 ```
+
+There are also some example actions with comments explaining how they work [here.](https://github.com/High-Fox/InventoryActions/tree/1.19.2/examples)
 
 ## Creating Inventory Actions
 
