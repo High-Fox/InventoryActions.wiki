@@ -27,6 +27,26 @@ Executes a function only if certain conditions are met
 * **`function`**: The function to run if all conditions pass
 * **`conditions`**: An array of conditions
 
+# Alternatives
+Executes the **first** group of functions which pass all their associated conditions
+
+```jsonc
+{
+    "type": "inventoryactions:alternatives",
+    "entries": [
+        {
+            "conditions": [ ... ],
+            "functions": [ ... ]
+        },
+        ...
+    ]
+}
+```
+
+* **`entries`**: An array of entry objects:
+    * **`conditions`**: Array of conditions that must pass
+    * **`functions`**: An array of functions that will run if this entry passes
+
 # Apply Modifiers
 Applies [item functions](https://minecraft.fandom.com/wiki/Item_modifier#Item_function_JSON_format) to an item.
 
