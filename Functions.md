@@ -28,7 +28,7 @@ Executes a function only if certain conditions are met
 * **`conditions`**: An array of conditions
 
 # Alternatives
-Executes the **first** group of functions which pass all their associated conditions
+Executes the first entry which passes all it's conditions
 
 ```jsonc
 {
