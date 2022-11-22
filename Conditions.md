@@ -73,9 +73,9 @@ Check certain information about the player
         ...
     },
     
-    "experience": ...,
+    "experience_level": ...,
     // OR
-    "experience": {
+    "experience_level": {
         "minimum": ...,
         "maximum": ...
     }
@@ -85,7 +85,7 @@ Check certain information about the player
 * **`dimension`**: **(Optional)**: The name of a dimension the player must be in
 * **`gamemode`**: **(Optional)**: The gamemode the player must be in (survival, adventure, creative, or spectator)
 * **`nbt`**: **(Optional)**: Nbt data to test against the player's
-* **`experience`**: **(Optional)**: How many experience levels the player must have. Either a constant value or an object with the minimum and maximum values
+* **`experience_level`**: **(Optional)**: How many experience levels the player must have. Either a constant value or an object with the minimum and maximum values
 
 # Item NBT Condition
 Checks an item's [NBT tag](https://minecraft.fandom.com/wiki/NBT_format)
