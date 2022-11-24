@@ -85,6 +85,7 @@ Check certain information about the player
 * **`dimension`**: **(Optional)**: The name of a dimension the player must be in
 * **`gamemode`**: **(Optional)**: The gamemode the player must be in (survival, adventure, creative, or spectator)
 * **`nbt`**: **(Optional)**: Nbt data to test against the player's
+  * You can test whether a number is within a range with `">2"` (inclusive greater than), `"<2"` (inclusive less than) and `"2...5"` (inclusive range)
 * **`experience_level`**: **(Optional)**: How many experience levels the player must have. Either a constant value or an object with the minimum and maximum values
 
 # Item NBT Condition
@@ -102,6 +103,7 @@ Checks an item's [NBT tag](https://minecraft.fandom.com/wiki/NBT_format)
 
 * **`source`**: An [[item source|Recurring Objects#item-source]] to test against
 * **`nbt`**: An object containing the nbt data the item must contain
+  * You can test whether a number is within a range with `">2"` (inclusive greater than), `"<2"` (inclusive less than) and `"2...5"` (inclusive range)
 
 # Item Map Condition
 Checks whether an item is contained within an [[item map|Recurring Objects#item-maps]].
