@@ -41,6 +41,20 @@ Checks if an item is contained in a tag.
 * **`source`**: An [[item source|Recurring Objects#item-source]] to test against
 * **`tags`**: Array of item tag names
 
+# Tool Condition
+Checks that an item is a certain tool type
+
+```jsonc
+{
+    "type": "inventoryactions:tool",
+    "source": ...,
+    "tool": ...
+}
+```
+
+* **`source`**: An [[item source|Recurring Objects#item-source]] to test against
+* **`tool`**: The type of tool, one of `sword`, `shield`, `pickaxe`, `axe`, `shovel`, `hoe` or `shears`
+
 # Item Tier Condition
 Checks an item's [tool tier](https://minecraft.fandom.com/wiki/Tiers#Tiers)
 
